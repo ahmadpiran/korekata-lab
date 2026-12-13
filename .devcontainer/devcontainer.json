@@ -10,6 +10,9 @@
       "minikube": "none"
     }
   },
+  "containerEnv": {
+    "KOREKATA_API": "https://korekata.com"
+  },
   "onCreateCommand": "bash .devcontainer/on-create.sh",
   "postStartCommand": "bash .devcontainer/post-start.sh"
 }
